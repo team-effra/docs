@@ -1,64 +1,100 @@
 ---
-title: "Splose"
+title: "splose"
 ---
 
 # Storing and updating patient insurance details
 
-Having set up your Splose account with Effra, you'll need to make sure you store patient insurance details in the right place so that we can smoothly submit your invoices.
+Having set up your splose account with Effra, you’ll want to make sure you store patient insurance details in the right place so that we can smoothly submit your invoices.
 
-In Splose, Effra extracts the insurance policy number and authorisation number from each invoice. There are two main options to ensure that these details are included in all the relevant invoices
+We recommend storing a patient’s insurance information in two places:
 
-## Cases
+- **Membership number** – within the patient’s profile.
+- **Pre-authorisation code** – within the case linked to the appointment being invoiced.
 
-The best option is to save insurance information in a case linked to the patient.
+Saving them here means that these details don’t need to appear on the invoice itself.
 
-To do this:
+We recommend saving the patient’s insurance details and linking the relevant case before raising an invoice to avoid any delays in submission.
 
-1. Navigate to your **Patients/Clients** page within Splose
-2. Search for and select a patient/client
-3. Within their profile, navigate to the **Cases** tab
-4. Select _New case_
-5. Complete the mandatory fields and add the insurance information to the _Notes_ box
-6. Select _Create case_ in the top right of the page
+## Storing a patient’s insurance membership number
 
-<Frame>
-  ![Screenshot 2026 08 13 At 15 33 58](/images/Screenshot-2026-08-13-at-15.33.58.png "Screenshot 2026 08 13 At 15 33 58")
-</Frame>
-
-With this created, you'll be able to link appointments in your calendar to specific cases, which will in turn automatically apply the patient's insurer details to any resulting invoices.
-
-## Patient Profile
-
-Alternatively, you can save the details within the **Other details** section of a patient/client's profile. 
+As a patient’s membership number will generally remain the same across different courses of treatment, we recommend storing it against their profile. This means you’ll only need to enter it once.
 
 To do this:
 
-1. Navigate to your **Patients/Clients** page within Splose
-2. Search for and select a patient/client
-3. Within their profile, click _Edit_
-4. On the **Edit details** page, add the insurance information to the _Other details box_
-5. Select the _Save_ button in the top right of the page
+1. Navigate to your **Patients/Clients** page within splose.
+2. Search for and select a patient/client.
+3. Within their profile, select **Edit**.
+4. On the **Edit details** page, add the patient’s membership number to the **Other details** box.
+5. Select **Save** in the top right of the page.
 
-Information saved here will automatically be added to any invoice raised for the patient.
+![Screenshot 2026 12 15 At 15 23 04](/images/Screenshot-2026-12-15-at-15.23.04.png "Screenshot 2026 12 15 At 15 23 04")
 
-<Frame>
-  ![Screenshot 2026 08 13 At 15 18 01](/images/Screenshot-2026-08-13-at-15.18.01.png "Screenshot 2026 08 13 At 15 18 01")
-</Frame>
+With the membership number saved here, Effra will automatically read this whenever submitting an invoice on the patient's behalf.
 
-# Submitting an invoice through Effra
+<Info>
+  > **Already using the Extra client invoice details box instead?** 
+  >
+  > Effra can also pick up membership numbers stored in this field, so there’s no need to change where you store them.
+</Info>
 
-With your patient's insurance details saved, you're now all set to raise invoices and submit them using Effra.
+## Storing a patient’s pre-authorisation code
 
-There are three options to create an invoice in Splose:
+We recommend using cases to store pre-authorisation codes, as this helps to clearly separate individual courses of treatment (particularly helpful where a patient has multiple authorisations).
 
-1. Direct from a calendar appointment (recommended)
-2. In a Client/Patient's profile, within the **Invoices** tab
-3. On the **Invoices** page
+When Effra picks up an invoice, it identifies the appointment being billed and looks at the case linked to that appointment to find the relevant pre-authorisation code.
 
-Each option will take you to the **Create Invoice** page, but we'd recommend doing it directly from the calendar appointment, as this will pre-populate the patient's name, their 'Extra invoice details' and the corresponding service being billed (e.g. appointment).
+To set this up:
 
-<Frame>
-  ![Screenshot 2026 08 13 At 15 06 35](/images/Screenshot-2026-08-13-at-15.06.35.png "Screenshot 2026 08 13 At 15 06 35")
-</Frame>
+1. Navigate to your **Patients/Clients** page within splose.
+2. Search for and select a patient/client.
+3. Within their profile, navigate to the **Cases** tab.
+4. Select **New case**.
+5. Complete the mandatory fields and add the pre-authorisation code to either the **Case number** or **Notes** field.
+6. Select **Create case** in the top right of the page.
 
-Once you're happy with the details, use the Create button in the top right hand corner to issue the invoice. Effra will then recognise the invoice as an insurer one, pull it through to our system and submit it to the relevant insurer.
+![Screenshot 2026 12 15 At 15 31 01](/images/Screenshot-2026-12-15-at-15.31.01.png "Screenshot 2026 12 15 At 15 31 01")
+
+Once you’ve created the case, make sure you link the relevant appointments to it in your calendar.
+
+For example, if a patient is receiving treatment for both a knee and a shoulder injury under different pre-authorisations, you can create a separate case for each. By linking each appointment to the relevant case, Effra can identify which pre-authorisation to use for each invoice.
+
+<Info>
+  If you already store both the membership number and pre-authorisation code in cases, Effra can pick up both from there. There’s no need to duplicate the membership number on the patient’s profile.
+</Info>
+
+## What if I don’t use cases?
+
+You don’t need to use cases to submit invoices through Effra.
+
+If you don’t use cases, you can store both the membership number and pre-authorisation code in the **Other details** or **Extra client invoice details** boxes within the patient’s profile.
+
+However, with this approach you may be asked to confirm which pre-authorisations applies to an invoice in Effra if a patient has multiple saved in their profile.
+
+## How does Effra identify an insurance invoice in splose?
+
+Effra uses the insurer’s name to distinguish insurance invoices from self-pay invoices.
+
+Accordingly, please include the insurer’s name in the description of the service being billed. For example:
+
+- Bupa – Initial Physiotherapy Assessment
+- AXA – Follow-up Physiotherapy Appointment
+
+If Effra can’t identify an insurer from the invoice line items, it will also check the linked case and the invoice’s **Extra invoice details** field.
+
+## Creating an invoice
+
+There are three ways to create an invoice in Splose:
+
+1. Directly from a calendar appointment (recommended).
+2. Within the **Invoices** tab of a patient/client’s profile.
+3. From the **Invoices** page.
+
+Each option will take you to the **Create Invoice** page.
+
+We recommend creating invoices directly from the calendar appointment. This will pre-populate the patient’s name and the service being billed, and allow Effra to identify the appointment and any case linked to it.
+
+![Screenshot 2026 12 15 At 15 37 57](/images/Screenshot-2026-12-15-at-15.37.57.png "Screenshot 2026 12 15 At 15 37 57")
+
+Once you’re happy with the details, select **Create** in the top right of the page.
+
+Effra will automatically pick up the insurance invoice and submit it to the relevant insurer, provided it has everything it needs. If any further information is required, the invoice will appear in **Action Required** in Effra.
